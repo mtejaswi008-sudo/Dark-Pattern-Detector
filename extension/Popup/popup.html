@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dark Pattern Detector</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <header class="mast">
+        <div class="mark" aria-hidden="true">
+            <span></span>
+        </div>
+        <div>
+            <p class="eyebrow">Shopping scan</p>
+            <h1>Dark Pattern Detector</h1>
+        </div>
+    </header>
+
+    <section class="site" id="siteCard">
+        <img id="favicon" alt="" hidden>
+        <div>
+            <p class="site-kicker">Open tab</p>
+            <p id="website">Looking at this window…</p>
+        </div>
+    </section>
+
+    <button id="scanBtn" type="button">Scan this page</button>
+    <p class="hint" id="hint">Open a product or cart page on Amazon, Flipkart, Myntra, or any other shop, then scan that tab.</p>
+
+    <section class="summary" id="summary" hidden>
+        <div>
+            <p class="eyebrow">Pressure</p>
+            <p id="status">Ready</p>
+        </div>
+        <p class="score" id="score">0</p>
+    </section>
+    <div class="meter" id="meter" hidden>
+        <span id="meterFill"></span>
+    </div>
+
+    <div id="results"></div>
+    <p id="message"></p>
+    <p class="footnote">Signals from the page you already have open. Read the final price before you pay.</p>
+
+    <script src="popup.js"></script>
+</body>
+</html>
